@@ -15,7 +15,14 @@
     "per-phase-demo-progress",
     "soft-fill-sheen",
     "success-notice-before-next-phase",
-    "numeric-stage-eta"
+    "numeric-stage-eta",
+    "admin-user-role-switch-card",
+    "admin-question-list-ten-per-page",
+    "product-upload-status-filters",
+    "admin-session-browse-memory",
+    "local-original-attachment-zip-download",
+    "product-upload-and-management",
+    "stable-download-loading-feedback"
   ],
   "files": [
     {
@@ -24,14 +31,14 @@
       "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
     },
     {
-      "path": "docs/assets/index-BTIAK5Hj.js",
-      "bytes": 1139351,
-      "git_sha": "bd8dc3d0926d14842511ea9b6e19a4a624ca0a63"
+      "path": "docs/assets/index-TcyXfIo6.css",
+      "bytes": 61623,
+      "git_sha": "acefc9179c66ef0aef7aa536aa6f0cf4c535dec9"
     },
     {
-      "path": "docs/assets/index-X0mv7Hnb.css",
-      "bytes": 56954,
-      "git_sha": "1c39384dd39e939762a8224bb3d69a45f62aeacd"
+      "path": "docs/assets/index-pqz7QogD.js",
+      "bytes": 1189964,
+      "git_sha": "8f6c440bf4e9ca5ef1ce34aebb9981c8c40026f9"
     },
     {
       "path": "docs/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
@@ -86,7 +93,7 @@
     {
       "path": "docs/index.html",
       "bytes": 439,
-      "git_sha": "7b1f51d0334cc4eb5fc8b48127b7a42da986706a"
+      "git_sha": "fdc6091e6d4e58d714ffc5e416e21fba3691bc46"
     }
   ]
 }

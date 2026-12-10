@@ -1,6 +1,6 @@
 {
   "status": "ready-for-github-pages",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "changes": [
     "stage-eta-instead-of-revisit-date",
     "rename-question-review-to-artifact-review",
@@ -29,7 +29,10 @@
     "separate-task-id-and-file-actions",
     "bottom-aligned-admin-records",
     "distinct-file-action-hierarchy",
-    "icon-only-refresh"
+    "icon-only-refresh",
+    "readable-14px-minimum-text",
+    "precheck-result-label",
+    "task-book-download-icon-size"
   ],
   "files": [
     {
@@ -38,14 +41,14 @@
       "git_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
     },
     {
-      "path": "docs/assets/index-DYaC74yy.css",
-      "bytes": 61870,
-      "git_sha": "204cdc507a783414a7ecdc1acce07e3e0d331bd4"
+      "path": "docs/assets/index-D7pv8W7O.js",
+      "bytes": 1191749,
+      "git_sha": "725a1e6a84290702d4050b26d405aebe6ae8f7ed"
     },
     {
-      "path": "docs/assets/index-kBPNyWQ3.js",
-      "bytes": 1191741,
-      "git_sha": "54a52d47f08dd81546fe6c23c93f19853b94d48c"
+      "path": "docs/assets/index-DVIvZwtq.css",
+      "bytes": 61914,
+      "git_sha": "3bc130430d815da723a464777599fa53cfc9f6e1"
     },
     {
       "path": "docs/assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
@@ -100,7 +103,7 @@
     {
       "path": "docs/index.html",
       "bytes": 439,
-      "git_sha": "fe5a4299156007ec21f7a997416277aebaf2b98c"
+      "git_sha": "612ceb3a5418bcafb985de85a588eb0f476fce45"
     }
   ]
 }
